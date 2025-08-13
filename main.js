@@ -42,6 +42,7 @@ searchbtn.addEventListener("click", () => {
 const iconCode = geodata.list[0].weather[0].icon;
 const iconUrl = `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
  icon.src = iconUrl
+ description.textContent = `description: ${geodata.list[0].weather[0].description}`
     return fetch(weatherurl)
   })
    
@@ -58,7 +59,6 @@ const iconUrl = `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
 }
   weatherinfo.style.display = 'block'
    temp.textContent = ` ${weatherdata.main.temp}C`;
- description.textContent = `description: ${weatherdata.weather[0].description}`
  humidity.textContent = `humidity: ${weatherdata.main.humidity}`;
  windspeed.textContent = `wind: ${weatherdata.wind.speed}`;
 })

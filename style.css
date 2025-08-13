@@ -9,10 +9,10 @@ body {
     background: #222;
     display: flex;
     flex-direction: column;
-    align-items: center; /* Centering the content horizontally */
-    justify-content: center; /* Centering the content vertically */
+    align-items: center; 
+    justify-content: center;
     height: 100vh;
-    text-align: center; /* Centering text */
+    text-align: center
 }
 
 .title {
@@ -35,6 +35,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    height: 400px;
 }
 .search {
     width: 100%;
